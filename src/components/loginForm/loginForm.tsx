@@ -1,0 +1,52 @@
+import { View } from "react-native";
+import styles from "./loginForm.styles";
+import MailInput from "../mailInput/mailInput";
+import ContraseñaInput from "../contraseñaInput/contraseñaInput";
+import Boton from "../boton/boton";
+import MensajeAlerta from "../mensajeAlerta/mensajeAlerta";
+
+export default function LoginForm() {
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [mensaje, setMensaje] = useState("");
+  const [esError, setEsError] = useState(false);
+
+  const usuarioValido = "simon@galaxies.dev";
+  const contraseñaValida = "1234567";
+
+  const validarLogin = () => {
+    if (
+      email === usuarioValido &&
+      password === contraseñaValida
+    ) {
+      setMensaje("Login exitoso");
+      setEsError(false);
+    } else {
+      setMensaje(
+        "Usuario o contraseña incorrectos. Vuelva a intentar."
+      );
+      setEsError(true);
+    }
+  };
+
+  return (
+    <View style={styles.container}>
+      <MailInput
+        value={email}
+        onChangeText={setEmail}
+      />
+
+      <ContraseñaInput
+        value={password}
+        onChangeText={setPassword}
+      />
+
+      <Boton onPress={validarLogin} />
+
+      <MensajeAlerta
+        mensaje={mensaje}
+        esError={esError}
+      />
+    </View>
+  );
+}
