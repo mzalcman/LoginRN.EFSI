@@ -4,6 +4,7 @@ import MailInput from "../mailInput/mailInput";
 import ContraseñaInput from "../contraseñaInput/contraseñaInput";
 import Boton from "../boton/boton";
 import MensajeAlerta from "../mensajeAlerta/mensajeAlerta";
+import { useState } from "react";
 
 export default function LoginForm() {
   const [email, setEmail] = useState("");
