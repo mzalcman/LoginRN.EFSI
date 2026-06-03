@@ -1,21 +1,12 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
-
+import { View } from "react-native";
+import Header from "./src/components/header/header";
+import LoginForm from "./src/components/loginForm/loginForm";
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Hola</Text>
-      <StatusBar style="light" />
+    <View style={{ flex: 1}}>
+      <Header />
+      <LoginForm />
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});

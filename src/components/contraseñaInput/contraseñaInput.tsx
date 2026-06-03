@@ -5,6 +5,7 @@ interface ContraseñaInputProps {
   value: string;
   onChangeText: (text: string) => void;
 }
+{/*La IA nos dijo para que sirve onChangeText, el resto del componente lo hicimos nosotros*/}
 
 export default function contraseñaInput({
   value,

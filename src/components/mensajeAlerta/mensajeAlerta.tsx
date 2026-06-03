@@ -6,6 +6,7 @@ interface MensajeAlertaProps {
   esError: boolean;
 }
 
+{/*Hecho con IA*/}
 export default function mensajeAlerta({
   mensaje,
   esError,

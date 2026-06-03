@@ -1,4 +1,4 @@
-import { View } from "react-native";
+import { View, Text, Image } from "react-native";
 import styles from "./loginForm.styles";
 import MailInput from "../mailInput/mailInput";
 import ContraseñaInput from "../contraseñaInput/contraseñaInput";
@@ -32,22 +32,29 @@ export default function LoginForm() {
 
   return (
     <View style={styles.container}>
+      <Image source={require("../../../assets/CocaCola_.png")} style={styles.image} /> 
+
       <MailInput
         value={email}
-        onChangeText={setEmail}
-      />
+        onChangeText={setEmail}/>
 
       <ContraseñaInput
         value={password}
-        onChangeText={setPassword}
-      />
+        onChangeText={setPassword}/>
 
       <Boton onPress={validarLogin} />
 
       <MensajeAlerta
         mensaje={mensaje}
-        esError={esError}
-      />
+        esError={esError}/>
+
+      <Text style={styles.link}>
+        ¿Olvidaste la clave?
+      </Text>
+      
+      <Text style={styles.link}>
+        Crear cuenta
+      </Text>
     </View>
   );
 }

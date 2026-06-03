@@ -9,8 +9,8 @@ export default function boton({ onPress }: BotonProps) {
   return (
     <Pressable
       style={styles.button}
-      onPress={onPress}
-    >
+      onPress={onPress}>
+        
       <Text style={styles.text}>
         INGRESAR
       </Text>
